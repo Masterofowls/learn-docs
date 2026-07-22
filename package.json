@@ -1,0 +1,21 @@
+{
+  "name": "learn-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web development learning docs — Markdoc + Next.js static site",
+  "scripts": {
+    "predev": "node scripts/sync-content.mjs",
+    "dev": "next dev -p 9000",
+    "prebuild": "node scripts/sync-content.mjs",
+    "build": "next build",
+    "start": "next start -p 9000",
+    "sync": "node scripts/sync-content.mjs"
+  },
+  "dependencies": {
+    "@markdoc/markdoc": "^0.5.4",
+    "@markdoc/next.js": "^0.5.0",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
